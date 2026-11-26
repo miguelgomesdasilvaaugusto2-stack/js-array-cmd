@@ -116,4 +116,4 @@ const listaComMap = funcionarios.map((funcionario) => {
 });
 console.log(listaComMap);
 
-// O map serve própriamente para criar um novo array a partir do array original (como neste caso), já o .forEach lê os valores dentro da lista e retorna um resultado externo (pode fazer um console.log ou modificar uma variável externa).
+// O map serve própriamente para criar um novo array a partir do array original (como neste caso), já o .forEach lê os valores dentro da lista e retorna um resultado externo (pode fazer um console.log ou modificar uma variável externa, neste caso, retonará 'undefined', pois não pode fazer tais ações).
